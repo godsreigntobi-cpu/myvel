@@ -35,3 +35,4 @@ To grant the first admin, sign that account up, then run this in Supabase SQL Ed
 Before releasing mobile sales, configure StoreKit and Google Play Billing for digital books and validate store receipts server-side. Complete payment, tax, copyright, privacy, age-rating, and store-policy reviews before accepting public submissions or running live payments.
 
 `wallet_entries` is an immutable ledger. Payment webhooks verify provider signatures and provider-side payment details before they unlock purchases or credit wallets. Reader premium access is recorded from verified subscription webhooks only. Reconcile payment and subscription state against provider dashboards. Never treat a client-supplied callback as proof of payment. Web sign-up/sign-in and author draft saving use the Supabase anon key plus RLS-protected functions; checkout and verified webhook processing require server-only service-role and payment-provider keys.
+
