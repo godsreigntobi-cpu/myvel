@@ -1,0 +1,10 @@
+{
+  "name": "myvel-marketplace",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev:web": "npm --workspace apps/web run dev",
+    "dev:mobile": "npm --workspace apps/mobile run start",
+    "dev:mobile:web": "npm --workspace apps/mobile run web"
+  }
+}

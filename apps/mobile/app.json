@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Myvel",
+    "slug": "myvel",
+    "scheme": "myvel",
+    "plugins": ["expo-router"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#132b32" } },
+    "web": { "bundler": "metro" }
+  }
+}
